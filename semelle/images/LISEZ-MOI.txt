@@ -1,0 +1,10 @@
+Placez vos photos ici, avec exactement ces noms :
+
+hero.jpg          Grande photo d'accueil (paysage, 1920x900 conseillé)
+cat-running.jpg   Tuile Running (4:3)
+cat-ville.jpg     Tuile Ville (4:3)
+cat-rando.jpg     Tuile Randonnée (4:3)
+p1.jpg ... p8.jpg Photos des 8 produits (carrées, 1000x1000 conseillé)
+
+Si une photo manque, un dessin de basket s'affiche à la place.
+Pour changer les noms, modifiez le champ "img" dans script.js.

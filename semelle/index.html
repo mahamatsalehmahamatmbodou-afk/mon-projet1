@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Semelle – Baskets running et ville, livraison en Algérie</title>
+<meta name="description" content="Baskets running, ville et randonnée. Livraison dans les 58 wilayas, paiement à la réception.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="top">Livraison dans les 58 wilayas · Paiement à la réception · Échange sous 7 jours</div>
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#haut">semelle</a>
+    <nav><a href="#categories">Catégories</a><a href="#boutique">Boutique</a><a href="#livraison">Livraison</a></nav>
+    <div class="acts">
+      <input id="q" type="search" placeholder="Rechercher un modèle" aria-label="Rechercher">
+      <button class="cartb" id="openCart" aria-label="Ouvrir le panier">Panier <span class="n" id="count">0</span></button>
+    </div>
+  </div>
+</header>
+
+<main id="haut">
+  <section class="hero">
+    <div class="wrap">
+      <p class="kick">Nouvelle collection</p>
+      <h1>Courez, marchez,<br>sortez en confiance.</h1>
+      <p class="lead">Des baskets choisies pour le confort et la durée, à des prix clairs.</p>
+      <a class="btn" href="#boutique">Voir la collection</a>
+    </div>
+  </section>
+
+  <section class="wrap" id="categories">
+    <div class="cats">
+      <a class="cat" href="#boutique" data-go="Running" style="--bg:#FF6A4D;--img:url(images/cat-running.jpg)"><span>Running</span></a>
+      <a class="cat" href="#boutique" data-go="Ville" style="--bg:#0F1B3D;--img:url(images/cat-ville.jpg)"><span>Ville</span></a>
+      <a class="cat" href="#boutique" data-go="Randonnée" style="--bg:#5D7A68;--img:url(images/cat-rando.jpg)"><span>Randonnée</span></a>
+    </div>
+  </section>
+
+  <section class="wrap shop" id="boutique">
+    <div class="head">
+      <h2>La collection</h2>
+      <div class="tools">
+        <div class="tools" id="filters" role="group" aria-label="Catégorie"></div>
+        <select id="sort" aria-label="Trier"><option value="def">Sélection</option><option value="asc">Prix croissant</option><option value="desc">Prix décroissant</option></select>
+      </div>
+    </div>
+    <p class="res" id="res"></p>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section class="wrap promise" id="livraison">
+    <div><b>Livraison 48 à 72 h</b><p>Alger sous 24 h, autres wilayas sous 72 h.</p></div>
+    <div><b>Essayez, puis payez</b><p>Paiement en espèces à la réception.</p></div>
+    <div><b>Échange sous 7 jours</b><p>Mauvaise pointure ? Échange gratuit.</p></div>
+    <div><b>Service client</b><p>Du samedi au jeudi, de 9 h à 18 h.</p></div>
+  </section>
+</main>
+
+<footer><div class="wrap foot-in"><span class="logo">semelle</span><span>© 2026 Semelle · Alger · contact@semelle.dz</span></div></footer>
+
+<div class="veil" id="veil"></div>
+<aside id="drawer" aria-label="Panier" aria-hidden="true">
+  <div class="ah"><h2>Votre panier</h2><button class="x" id="closeCart" aria-label="Fermer le panier">×</button></div>
+  <div class="items" id="items"></div>
+  <div class="foot" id="foot">
+    <div class="tot"><span>Total</span><span id="total">0 DA</span></div>
+    <div class="form hide" id="form">
+      <input id="fn" placeholder="Nom complet" autocomplete="name">
+      <input id="fp" placeholder="Téléphone" autocomplete="tel" inputmode="tel">
+      <input id="fw" placeholder="Wilaya et adresse" autocomplete="street-address">
+    </div>
+    <button class="btn" id="checkout" disabled>Commander</button>
+  </div>
+  <div class="ok hide" id="ok"><h3>Commande envoyée</h3><p id="okmsg"></p><button class="btn" id="back">Continuer mes achats</button></div>
+</aside>
+<script src="script.js"></script>
+</body>
+</html>
